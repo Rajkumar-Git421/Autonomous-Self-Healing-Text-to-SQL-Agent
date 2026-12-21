@@ -1,0 +1,24 @@
+@'
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs
+logs/
+*.log
+
+# Database files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+'@ | Set-Content .gitignore
